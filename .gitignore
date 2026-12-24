@@ -1,0 +1,11 @@
+dist
+node_modules
+worker
+package-lock.json
+yarn-error.log
+.cargo-ok
+.wrangler
+content/shops.json
+.vitest/
+
+.env

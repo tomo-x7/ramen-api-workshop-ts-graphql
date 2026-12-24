@@ -1,0 +1,40 @@
+{
+  "name": "ramen-api",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "check": "oxfmt --check && oxlint --type-aware && pnpm run check:types",
+    "check:write": "oxfmt --write && oxlint --type-aware --fix && pnpm run check:types",
+    "check:types": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json",
+    "test": "vitest run",
+    "test:validate": "vitest run --project validate",
+    "test:client": "vitest run --project client",
+    "test:watch": "vitest --watch",
+    "dev": "pnpm --parallel \"/^dev:.*/\"",
+    "dev:server": "node --watch ./src/server/index.ts",
+    "dev:client": "vite"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.15.30",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@typescript/typescript-wasip1-wasm": "7.1.2",
+    "@vitejs/plugin-react": "^6.4.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "typescript": "7.1.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.15.0"
+}

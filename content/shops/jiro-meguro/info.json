@@ -1,0 +1,19 @@
+{
+  "id": "jiro-meguro",
+  "name": "ラーメン二郎 目黒店",
+  "prefecture": "東京都",
+  "photos": [
+    {
+      "name": "jiro-meguro-001.jpg",
+      "width": 800,
+      "height": 600,
+      "authorId": "yusukebe"
+    },
+    {
+      "name": "jiro-meguro-002.jpg",
+      "width": 480,
+      "height": 640,
+      "authorId": "qlitre"
+    }
+  ]
+}

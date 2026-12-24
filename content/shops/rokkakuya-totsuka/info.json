@@ -1,0 +1,31 @@
+{
+  "id": "rokkakuya-totsuka",
+  "name": "六角家 戸塚店",
+  "prefecture": "神奈川県",
+  "photos": [
+    {
+      "name": "rokkakuya-totsuka-001.jpg",
+      "width": 1200,
+      "height": 900,
+      "authorId": "yusukebe"
+    },
+    {
+      "name": "rokkakuya-totsuka-002.jpg",
+      "width": 1200,
+      "height": 900,
+      "authorId": "yusukebe"
+    },
+    {
+      "name": "rokkakuya-totsuka-003.jpg",
+      "width": 1200,
+      "height": 900,
+      "authorId": "yusukebe"
+    },
+    {
+      "name": "rokkakuya-totsuka-004.jpg",
+      "width": 1200,
+      "height": 900,
+      "authorId": "yusukebe"
+    }
+  ]
+}

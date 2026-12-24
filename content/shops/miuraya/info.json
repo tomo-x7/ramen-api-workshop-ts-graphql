@@ -1,0 +1,13 @@
+{
+  "id": "miuraya",
+  "name": "三浦家",
+  "prefecture": "東京都",
+  "photos": [
+    {
+      "name": "miuraya-001.jpg",
+      "width": 480,
+      "height": 640,
+      "authorId": "amekuhideki"
+    }
+  ]
+}
